@@ -1,0 +1,6 @@
+
+This is my first Playwright file upload assignment.
+
+Testing file upload using Playwright with TypeScript.
+
+Expected result: File uploaded successfully.
